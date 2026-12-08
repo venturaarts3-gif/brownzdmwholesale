@@ -54,5 +54,192 @@ window.BUYER_CRITERIA = [
     "details": "0.75–1.5 acres; 25K+ vehicles/day; 50K+ residents within 5 miles; $70K+ average household income",
     "updated": "",
     "published": true
+  },
+  {
+    "id": "BZDM-002A",
+    "category": "residential",
+    "title": "Dallas–Fort Worth Residential Investor",
+    "markets": "Dallas–Fort Worth, TX; South Dallas, Mesquite, Garland, Southeast Fort Worth",
+    "assetTypes": "Single-family homes, townhomes",
+    "budget": "250000",
+    "details": "3+ beds, 1+ bath, 1,000+ sqft; Fix and flip; cosmetic to full gut renovation. No rural properties, new-build subdivisions or vacant land.",
+    "updated": "12/08/2026",
+    "published": true
+  },
+  {
+    "id": "BZDM-003A",
+    "category": "residential",
+    "title": "Multi-State Single-Family Home Investor",
+    "markets": "AL, CA, FL, GA, IN, KS, MO, NC, TN, TX",
+    "assetTypes": "Detached single-family homes",
+    "budget": "",
+    "details": "Maximum 3-acre lot; ARV $125,000–$500,000. Built 1950–2018. Dated or renovation-ready homes. Vacant or occupied. No manufactured homes.; Closing: 14–60 days",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-004A",
+    "category": "land",
+    "title": "Vacant Land Investor",
+    "markets": "Not disclosed",
+    "assetTypes": "Off-market vacant land",
+    "budget": "",
+    "details": "Deal-specific pricing",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-005A",
+    "category": "commercial",
+    "title": "Northwest Indiana Investment Buyer",
+    "markets": "NW Indiana: Lake, Porter, LaPorte counties",
+    "assetTypes": "Multifamily; commercial; mixed-use; land; select SFR; portfolios",
+    "budget": "500000 – 1500000",
+    "details": "5+ units preferred; smaller considered; Value-add, distressed or stabilized; occupied or vacant; no manufactured/mobile homes; Closing: 7 days possible subject to approval, title and funding",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-006A",
+    "category": "residential",
+    "title": "Residential Rental Investor",
+    "markets": "19 Midwest/Sunbelt markets; confirm specific market",
+    "assetTypes": "SFR; condos; townhomes; portfolios",
+    "budget": "",
+    "details": "3+ beds; 1+ bath; 1,000–4,000 sf; max 2 acres; Value $100k–$525k; generally 1940+; no major repairs or septic; leased/vacant",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-007A",
+    "category": "commercial",
+    "title": "Nationwide Hotel Investor",
+    "markets": "United States",
+    "assetTypes": "Hotels",
+    "budget": "",
+    "details": "Submit flag/franchise, T12 P&L, occupancy, ADR, RevPAR, STR, capex, maintenance/PIP",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-008A",
+    "category": "land",
+    "title": "Southwest Florida Land Investor",
+    "markets": "Lehigh Acres ZIPs 33973, 33976, 33936, 33974",
+    "assetTypes": "Vacant residential lots",
+    "budget": "12000",
+    "details": "0.25 acre; Buildable; no wetlands or soil issues",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-008B",
+    "category": "land",
+    "title": "Southwest Florida Land Investor",
+    "markets": "Cape Coral freshwater",
+    "assetTypes": "Vacant residential lots",
+    "budget": "65000",
+    "details": "No seawall; flood zone X; assessments paid",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-008C",
+    "category": "land",
+    "title": "Southwest Florida Land Investor",
+    "markets": "Cape Coral freshwater",
+    "assetTypes": "Vacant residential lots",
+    "budget": "75000",
+    "details": "With seawall; flood zone X; assessments paid",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-008D",
+    "category": "land",
+    "title": "Southwest Florida Land Investor",
+    "markets": "Cape Coral waterfront",
+    "assetTypes": "Vacant residential lots",
+    "budget": "",
+    "details": "Canal/Gulf access; deal-specific pricing",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-008E",
+    "category": "land",
+    "title": "Southwest Florida Land Investor",
+    "markets": "Punta Gorda; Tropical Gulf Acres; Rotonda West; Rotonda Meadows",
+    "assetTypes": "Vacant residential lots",
+    "budget": "10000",
+    "details": "Vacant lots",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-008F",
+    "category": "land",
+    "title": "Southwest Florida Land Investor",
+    "markets": "North Port",
+    "assetTypes": "Vacant residential lots",
+    "budget": "20000",
+    "details": "Vacant residential lots",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-009A",
+    "category": "commercial",
+    "title": "Nationwide Commercial Investor",
+    "markets": "Nationwide",
+    "assetTypes": "MHP; RV; storage; MF; hotels; industrial/IOS; retail/net lease; land",
+    "budget": "250000",
+    "details": "Off-market preferred; stated range $250k–$20M+",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-011A",
+    "category": "residential",
+    "title": "Residential Value-Add Investor",
+    "markets": "Multiple US markets; location-specific criteria",
+    "assetTypes": "SFR",
+    "budget": "",
+    "details": "Distressed, inherited, off-market, foreclosure-related; Closing: ASAP subject to title and structure",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-012A",
+    "category": "land",
+    "title": "Development Land Investor",
+    "markets": "Texas opportunities reviewed; broader markets unknown",
+    "assetTypes": "Development land",
+    "budget": "",
+    "details": "Development-suitable configuration; address/APN and owner required",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-013A",
+    "category": "commercial",
+    "title": "Small Multifamily Investor",
+    "markets": "WA: South King, Pierce, Thurston, Snohomish, Skagit/I-5; KS: Wichita, KC outskirts, Topeka, Lawrence; TX suburbs/smaller cities",
+    "assetTypes": "Multifamily",
+    "budget": "",
+    "details": "5–50 units; 1980s–2000s preferred; B/C; light cosmetic value-add; occupied/near stable; public utilities, gas heat; no electric/oil heat, heavy structural/deferred issues or downtown cores",
+    "updated": "",
+    "published": true
+  },
+  {
+    "id": "BZDM-014A",
+    "category": "commercial",
+    "title": "Distressed Hotel Investor",
+    "markets": "Nationwide",
+    "assetTypes": "Select-service through full-service hotels",
+    "budget": "",
+    "details": "Distressed/value-add; lender-owned, receivership, defaulted debt, pre-foreclosure",
+    "updated": "",
+    "published": true
   }
 ];
